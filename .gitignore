@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Model weights (large binary files — store separately or use Git LFS)
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Training runs & outputs
+runs/
+results/
+outputs/
+
+# Data (large datasets)
+data/images/
+data/labels/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# LibreOffice temp
+~$*

@@ -1,0 +1,31 @@
+names:
+- Aluminium foil
+- Battery
+- Bottle
+- Bottle cap
+- Can
+- Carton
+- Cup
+- Lid
+- Other plastic
+- Plastic bag & wrapper
+- Plastic container
+- Pop tab
+- Straw
+- Styrofoam piece
+- Unlabeled litter
+- Cigarette
+- Shoe
+- Rope & strings
+- Broken glass
+- Chemical bottle
+- Oil drum
+- Brick
+- Concrete debris
+- Asbestos sheet
+- Tire
+- Electronic waste
+nc: 26
+path: C:\Users\andyl\OneDrive\文件\S\illegal_waste_detection\data\combined
+train: images/train
+val: images/val
